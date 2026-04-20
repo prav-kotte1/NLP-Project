@@ -51,10 +51,11 @@ This project builds an end-to-end pipeline for **Indian Sign Language (ISL) vide
 
 
 ## 📂 Project Structure
+```md
 .
-├── Group14_NLPLab.ipynb # Main notebook (complete pipeline)
-└── README.md # Project documentation
-
+├── Group14_NLPLab.ipynb   # Main notebook (complete pipeline)
+└── README.md             # Project documentation
+```
 
 
 ## ⚙️ Requirements
@@ -78,7 +79,7 @@ pip install opencv-python-headless scikit-learn tqdm tensorflow
 4. Run all cells sequentially  
 
 
-## 📊 Key Features
+## Key Features
 
 - Efficient frame sampling from videos  
 - Transfer learning using pretrained CNN  
@@ -86,7 +87,7 @@ pip install opencv-python-headless scikit-learn tqdm tensorflow
 - Memory-conscious processing (batch-wise extraction)  
 
 
-## 🧠 Learning Focus
+## Learning Focus
 
 This project demonstrates:
 
@@ -95,7 +96,7 @@ This project demonstrates:
 - Practical use of pretrained CNNs in sequence tasks  
 
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Replace BiLSTM with Transformer-based models  
 - Use attention mechanisms  
@@ -103,7 +104,7 @@ This project demonstrates:
 - Fine-tune CNN instead of freezing  
 
 
-## 📌 Notes
+## Notes
 
 - Dataset is externally linked (not included in repo)  
 - Designed to run efficiently on Google Colab  
